@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "url": "https://github.com/tiger7xx/erp-updates/releases/latest",
-  "notes": "رسوم بيانية في التقارير، والترخيص لا يضيع بإعادة تثبيت ويندوز، والبيع الآجل من المحل، ومصفوفة المقاسات والألوان، وتحديث أمان .NET 10.0.16.",
+  "notes": "ألوان تنبيه في الجداول، وصف فلوس أوضح في «طلب جديد»، ورسالة للقوائم الفارغة — بالإضافة إلى الرسوم البيانية والترخيص الذي لا يضيع بإعادة تثبيت ويندوز.",
   "revoked": "ERPX1.eyJpc3N1ZWRVdGMiOiIyMDI2LTEyLTE5VDEwOjEzOjEzLjYyMDAzNDVaIiwibGljZW5zZUlkcyI6W119.UHyKh4WRV7VkTnFZ9ViScsriGSN-jp8fsYHrFTRx48T4K8RTOyKAgEY1kmS3qE-iVkop1eaTx5AHN7kf2Xx9dA"
 }
