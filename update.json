@@ -1,6 +1,6 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "url": "https://github.com/tiger7xx/erp-updates/releases/latest",
-  "notes": "نسخة احتياطية ثانية تلقائية في مجلد آخر، واقتراح شراء ذكي في «قائمة إعادة الطلب»، وتجديد الترخيص لنفس الجهاز دون استهلاك جهاز إضافي.",
+  "notes": "مبلغ إضافي على الطلب مع سببه، وإصلاح فاتورة البيع الآجل من المحل لتعرض المدفوع والمتبقي.",
   "revoked": "ERPX1.eyJpc3N1ZWRVdGMiOiIyMDI2LTEyLTE5VDEwOjEzOjEzLjYyMDAzNDVaIiwibGljZW5zZUlkcyI6W119.UHyKh4WRV7VkTnFZ9ViScsriGSN-jp8fsYHrFTRx48T4K8RTOyKAgEY1kmS3qE-iVkop1eaTx5AHN7kf2Xx9dA"
 }
