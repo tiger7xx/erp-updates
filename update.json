@@ -1,6 +1,6 @@
 {
-  "version": "1.1.7",
+  "version": "1.2.1",
   "url": "https://github.com/tiger7xx/erp-updates/releases/latest",
-  "notes": "مبلغ إضافي على الطلب مع سببه، وإصلاح فاتورة البيع الآجل من المحل لتعرض المدفوع والمتبقي.",
+  "notes": "وحدات قياس تضبطها بنفسك، وبيع سريع لعميل زائر، وحالة المرتجع الكامل والجزئي، ومساعدة عن بعد، وحماية أقوى للبيانات، وتقارير أسرع.",
   "revoked": "ERPX1.eyJpc3N1ZWRVdGMiOiIyMDI2LTEyLTE5VDEwOjEzOjEzLjYyMDAzNDVaIiwibGljZW5zZUlkcyI6W119.UHyKh4WRV7VkTnFZ9ViScsriGSN-jp8fsYHrFTRx48T4K8RTOyKAgEY1kmS3qE-iVkop1eaTx5AHN7kf2Xx9dA"
 }
